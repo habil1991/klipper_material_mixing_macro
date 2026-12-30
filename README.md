@@ -1,4 +1,4 @@
-# Klipper Material Mixing Macros (`klipper_material_mixing_macro`)
+# Klipper Material Mixing Macros for composite and functionally graded materials 3D printing (`klipper_material_mixing_macro`)
 
 Dual-extruder mixing macros for **Klipper**, pairing `M163` / `M164` mixing commands with `T0`–`T100` tool-change macros that sync `extruder` (`E0`) and `extruder_stepper extruder1` (`E1`) via `SYNC_EXTRUDER_MOTION`.
 
